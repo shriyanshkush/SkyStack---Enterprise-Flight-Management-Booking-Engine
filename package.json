@@ -1,0 +1,39 @@
+{
+  "name": "skystack-flight-engine",
+  "version": "1.0.0",
+  "description": "Enterprise Flight Management and Real-time Seat Reservation Engine built with Node.js, Express, MongoDB, and Redis.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "test": "jest --coverage --forceExit --maxWorkers=1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiteLife99/Nodejs-Mongo-POC.git"
+  },
+  "author": "Shriyansh Kushwaha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LiteLife99/Nodejs-Mongo-POC/issues"
+  },
+  "homepage": "https://github.com/LiteLife99/Nodejs-Mongo-POC#readme",
+  "dependencies": {
+    "aws-sdk": "^2.1322.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.1",
+    "ioredis-timeout": "^1.5.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^6.10.0",
+    "nodemon": "^2.0.20",
+    "os": "^0.1.2"
+  },
+  "devDependencies": {
+    "jest": "^29.4.3",
+    "supertest": "^6.3.3"
+  }
+}
